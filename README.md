@@ -13,8 +13,8 @@ three roles — **admin**, **seller** and **user (buyer)** — each with its own
 dashboard.
 
 ## Live URL
-- Client (Vercel): `https://<your-client-deployment>.vercel.app` *(replace after deployment)*
-- Server API: `https://<your-server-deployment>/api/v1` *(replace after deployment)*
+- Client (Vercel): https://bechedew-client.vercel.app
+- Server API: `https://bechedew-server.onrender.com/api/v1`
 
 ## Key Features
 - **Public marketplace** — hero, featured listings, popular categories,
@@ -40,14 +40,12 @@ dashboard.
   states, toast feedback and confirmation modals throughout
 
 ## Test Credentials
-> Replace the placeholders with the real test accounts before submission.
-> Do not commit real production passwords.
 
 | Role   | Email                    | Password              |
 |--------|--------------------------|-----------------------|
-| Admin  | `admin@bechedaw.com`     | `<admin-password>`    |
-| Seller | `seller@bechedaw.com`    | `<seller-password>`   |
-| User   | `user@bechedaw.com`      | `<user-password>`     |
+| Admin  | `voirabroy09@gmail.com`  | `919793Vk@`           |
+| Seller | `manikmiya@gmail.com`    | `852369Mm`            |
+| User   | `digontoroy@gmail.com`   | `Digonto12`           |
 
 ## Tech Stack & NPM Packages
 - **Framework:** Next.js 16 (App Router), React 19, TypeScript
@@ -101,7 +99,7 @@ dashboard.
 2. Framework preset: **Next.js** (auto-detected). Root directory: this folder.
 3. Add the environment variables in Vercel → Project → Settings →
    Environment Variables (same names as `.env.example`):
-   - `NEXT_PUBLIC_API_URL` → deployed server URL, e.g. `https://<server>/api/v1`
+   - `NEXT_PUBLIC_API_URL` → deployed server URL, e.g. `https://bechedew-server.onrender.com/api/v1`
    - `NEXT_PUBLIC_BETTER_AUTH_URL` and `BETTER_AUTH_URL` → deployed client URL
    - `BETTER_AUTH_SECRET` → same secret as the server
    - `MONGODB_URI` → same MongoDB database as the server
